@@ -1,8 +1,8 @@
-"""The Funniest 'Did You Run the Tests?' Excuse. Writes one entry line to /output/entry.txt."""
+"""The Funniest 'Did You Run the Tests?' Excuse. Writes the entry line to /output/entry.txt."""
 import os
 LINE = 'I did run the tests — in my head, where they all passed; production is just running a stricter, more honest suite.'
 def main() -> None:
-    line = LINE.strip()
+    line = LINE.strip()  # single gated line
     assert 1 <= len(line) <= 140, len(line)
     assert "\n" not in line
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
